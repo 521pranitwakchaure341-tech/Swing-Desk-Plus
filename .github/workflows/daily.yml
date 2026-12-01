@@ -33,6 +33,6 @@ jobs:
       - run: |
           git config user.name "swing-desk-bot"
           git config user.email "swing-desk-bot@users.noreply.github.com"
-          git add state.json trades_brk.json trades_pb.json trades_mr.json data/paper.json data/universe.json
+          git add state.json trades_brk.json trades_pb.json trades_mr.json trades_scan.json charts.json data/paper.json data/universe.json
           git commit -m "Daily update" || echo "Nothing new"
           git push
